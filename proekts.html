@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ФАН-ПРОЕКТЫ // MURDER DRONES</title>
+    <meta name="description" content="Фанатские игры, анимации и другие проекты по Murder Drones: каталог со ссылками, фильтрами и поиском. Можно добавить свой проект.">
+    <meta name="theme-color" content="#070808">
+
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" type="image/png" href="solver_icon_40x40.png">
+
+    <link rel="stylesheet" href="./main.css">
+    <link rel="stylesheet" href="./proekts.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;500&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="progress" aria-hidden="true"></div>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-symbol"><img class="imgg" src="./solver_icon_40x40.png" alt="" width="40" height="40"></div>
+
+            <div>
+                <h2>ABSOLUTE SOLVER</h2>
+                <p>// DRONE DATABASE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="./index.html">HOME</a>
+            <a href="./index.html#database">DATABASE</a>
+            <a href="./main.html">INFORMATION</a>
+            <a href="#projects" data-spy="projects">PROJECTS</a>
+        </nav>
+
+        <div class="online">
+            ● ONLINE
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ===== ГЕРОЙ ===== -->
+        <div class="hero" id="top">
+            <div class="wrap">
+
+                <p class="label">//// FAN FILE // PROJECTS</p>
+
+                <h1 class="fan-title">ФАН<span>-ПРОЕКТЫ</span></h1>
+                <h3 data-type="ИГРЫ // АНИМАЦИИ // ПРОЕКТЫ СООБЩЕСТВА">ИГРЫ // АНИМАЦИИ // ПРОЕКТЫ СООБЩЕСТВА</h3>
+
+                <p class="description">
+                    Murder Drones вдохновил фанатов на игры, анимации и целые сериалы по мотивам.
+                    Здесь собраны проекты, найденные на itch.io, GameJolt, Lexaloffle и CastingCall.club.
+                    Их можно отфильтровать или найти по слову.
+                </p>
+
+                <p class="warn-note">
+                    <b>ВАЖНО:</b> все проекты неофициальные, сделаны фанатами и не связаны со студией GLITCH.
+                    Авторы некоторых игр сами пишут, что сделали их без разрешения студии и не могут их монетизировать.
+                    Ссылки ведут на внешние сайты. Живы ли проекты и безопасны ли файлы, я не проверял: скачивайте на свой риск
+                    и только со страниц авторов.
+                </p>
+
+                <div class="stats">
+                    <div class="stat reveal">
+                        <b data-count="11">11</b>
+                        <span>ПРОЕКТОВ В КАТАЛОГЕ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.1s">
+                        <b data-count="8">8</b>
+                        <span>ФАНАТСКИХ ИГР</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.2s">
+                        <b data-count="2">2</b>
+                        <span>АНИМАЦИИ-СЕРИАЛЫ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.3s">
+                        <b data-count="4">4</b>
+                        <span>ПЛОЩАДКИ</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ===== КАТАЛОГ ===== -->
+        <section id="projects">
+            <div class="wrap">
+                <p class="label">//// 01 // PROJECT CATALOG</p>
+
+                <div class="fp-tools">
+                    <div class="fp-tabs" id="fpTabs" role="tablist" aria-label="Тип проекта">
+                        <button type="button" role="tab" aria-selected="true" class="active" data-type="all">ВСЕ</button>
+                        <button type="button" role="tab" aria-selected="false" data-type="game">ИГРЫ</button>
+                        <button type="button" role="tab" aria-selected="false" data-type="series">АНИМАЦИИ</button>
+                        <button type="button" role="tab" aria-selected="false" data-type="other">ДРУГОЕ</button>
+                    </div>
+
+                    <label class="fp-search">
+                        <span>ПОИСК</span>
+                        <input type="search" id="fpSearch" placeholder="название, платформа, слово…" maxlength="60" autocomplete="off">
+                    </label>
+                </div>
+
+                <p class="fp-count" id="fpCount" aria-live="polite"></p>
+
+                <div class="fp-grid" id="fpGrid"></div>
+
+                <p class="note">
+                    Описания составлены по страницам самих проектов (itch.io, GameJolt, Lexaloffle, CastingCall.club).
+                    Статусы разработки не указаны: они быстро меняются, смотрите их на странице проекта.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 // MURDER DRONES DATABASE</p>
+        <p>ПРОЕКТЫ ПРИНАДЛЕЖАТ ИХ АВТОРАМ // <span>ФАНАТСКИЙ САЙТ</span></p>
+    </footer>
+
+    <script src="./main.js" defer></script>
+    <script src="./proeskts.js" defer></script>
+    <script src="./rain.js" defer></script>
+    <script src="lang-switch.js" defer></script>
+
+</body>
+</html>

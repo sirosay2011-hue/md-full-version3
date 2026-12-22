@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>МУЗЫКА И РЕЙТИНГ СЕРИЙ // MURDER DRONES</title>
+    <meta name="description" content="Саундтрек Murder Drones: тома AJ DiSpirito, треки, клип. Поставьте оценки сериям и музыке и соберите свой топ.">
+    <meta name="theme-color" content="#070808">
+
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" type="image/png" href="solver_icon_40x40.png">
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="music.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;500&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="progress" aria-hidden="true"></div>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-symbol"><img class="imgg" src="solver_icon_40x40.png" alt="" width="40" height="40"></div>
+
+            <div>
+                <h2>ABSOLUTE SOLVER</h2>
+                <p>// DRONE DATABASE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="index.html#database">DATABASE</a>
+            <a href="main.html">INFORMATION</a>
+            <a href="#rating" data-spy="rating">RATING</a>
+            <a href="#soundtrack" data-spy="soundtrack">SOUNDTRACK</a>
+            <a href="#mv" data-spy="mv">VIDEO</a>
+            <a href="#synth" data-spy="synth">SYNTH</a>
+        </nav>
+
+        <div class="online">
+            ● ONLINE
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ===== ГЕРОЙ ===== -->
+        <div class="hero" id="top">
+            <div class="wrap">
+
+                <p class="label">//// MUSIC FILE // RATING</p>
+
+                <h1 class="music-title">МУЗЫКА <span>И РЕЙТИНГ</span></h1>
+                <h3 data-type="САУНДТРЕК // ТВОЙ ТОП СЕРИЙ // СИНТЕЗАТОР SOLVER">САУНДТРЕК // ТВОЙ ТОП СЕРИЙ // СИНТЕЗАТОР SOLVER</h3>
+
+                <p class="description">
+                    Музыку к сериалу написал AJ DiSpirito. Здесь собраны тома саундтрека, треки и клип,
+                    а ещё можно поставить оценки каждой серии и её музыке и увидеть собственный топ.
+                </p>
+
+                <div class="eq" id="eq" aria-hidden="true"></div>
+
+                <div class="stats">
+                    <div class="stat reveal">
+                        <b data-count="8">8</b>
+                        <span>СЕРИЙ ДЛЯ ОЦЕНКИ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.1s">
+                        <b data-count="3">3</b>
+                        <span>ТОМА САУНДТРЕКА</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.2s">
+                        <b data-count="12">12</b>
+                        <span>ТРЕКОВ В СПИСКЕ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.3s">
+                        <b data-count="1">1</b>
+                        <span>ОФИЦИАЛЬНЫЙ КЛИП</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ===== РЕЙТИНГ ===== -->
+        <section id="rating">
+            <div class="wrap">
+                <p class="label">//// 01 // EPISODE RATING</p>
+
+                <p class="note top-note">
+                    Поставьте каждой серии две оценки от 1 до 10: за саму серию и за её музыку.
+                    Повторный клик по той же оценке снимает её. Рейтинг личный: он сохраняется только в вашем браузере.
+                </p>
+
+                <div class="rate-grid">
+
+                    <div class="rate-list" id="rateList"></div>
+
+                    <aside class="board-box">
+                        <div class="board-tabs" id="boardTabs" role="tablist" aria-label="Что показывать в топе">
+                            <button type="button" class="active" role="tab" aria-selected="true" data-sort="total">ОБЩИЙ</button>
+                            <button type="button" role="tab" aria-selected="false" data-sort="e">СЕРИИ</button>
+                            <button type="button" role="tab" aria-selected="false" data-sort="m">МУЗЫКА</button>
+                        </div>
+
+                        <ol class="board" id="board"></ol>
+
+                        <div class="board-tools">
+                            <button type="button" id="copyTop">СКОПИРОВАТЬ ТОП</button>
+                            <button type="button" id="resetRatings">СБРОСИТЬ</button>
+                        </div>
+                        <p class="board-msg" id="boardMsg" aria-live="polite"></p>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== САУНДТРЕК ===== -->
+        <section id="soundtrack">
+            <div class="wrap">
+                <p class="label">//// 02 // SOUNDTRACK</p>
+
+                <div class="albums">
+
+                    <details class="album reveal" open>
+                        <summary>
+                            <span class="vol">VOL.1</span>
+                            <span class="a-name">Murder Drones Volume 1<small>Original Webseries Soundtrack // AJ DiSpirito // 15.03.2023</small></span>
+                        </summary>
+                        <div class="a-body">
+                            <p class="a-text">Первый том саундтрека, около 25 минут. Нажмите на название трека, чтобы послушать его в плеере Deezer (без входа в Deezer обычно играет только отрывок), и на сердце, чтобы добавить трек в любимые. Показаны все 16 треков первого тома. Остальные песни, включая Forever, ниже.</p>
+                            <ol class="tracks" id="tracks"></ol>
+                        </div>
+                    </details>
+
+                    <details class="album reveal" style="--d:.1s">
+                        <summary>
+                            <span class="vol">VOL.2</span>
+                            <span class="a-name">Murder Drones, Vol. 2<small>Original Soundtrack // AJ DiSpirito // 24.08.2023 // 43:22</small></span>
+                        </summary>
+                        <div class="a-body">
+                            <p class="a-text">Второй том вышел 24 августа 2023 года, через шесть дней после шестой серии, Dead End. Длится 43 минуты 22 секунды.</p>
+                        </div>
+                    </details>
+
+                    <details class="album reveal" style="--d:.2s">
+                        <summary>
+                            <span class="vol">VOL.3</span>
+                            <span class="a-name">Murder Drones Volume 3<small>Original Webseries Soundtrack // AJ DiSpirito</small></span>
+                        </summary>
+                        <div class="a-body">
+                            <p class="a-text">Третий том издан под тем же названием серии. Точная дата и список треков в найденных источниках не указаны, поэтому здесь их нет.</p>
+                        </div>
+                    </details>
+
+                    <details class="album reveal" style="--d:.3s">
+                        <summary>
+                            <span class="vol">PILOT</span>
+                            <span class="a-name">Murder Drones Mini Album<small>Original Pilot Soundtrack // AJ DiSpirito</small></span>
+                        </summary>
+                        <div class="a-body">
+                            <p class="a-text">Музыка пилотной серии. Нажмите на название, чтобы открыть трек на YouTube, и на сердце, чтобы добавить его в любимые.</p>
+                            <ol class="tracks" id="tracksPilot"></ol>
+                        </div>
+                    </details>
+
+                    <details class="album reveal" style="--d:.4s">
+                        <summary>
+                            <span class="vol">MORE</span>
+                            <span class="a-name">Другие треки<small>Forever, Eternal DESTROYER и другие песни из сериала // AJ DiSpirito</small></span>
+                        </summary>
+                        <div class="a-body">
+                            <p class="a-text">Песни из поздних серий и отдельные релизы, которых нет в первом томе. Названия взяты из плейлистов и каталогов, длительность и точное разбиение по томам не подтверждены, поэтому треки открываются поиском на YouTube.</p>
+                            <ol class="tracks" id="tracksMore"></ol>
+                        </div>
+                    </details>
+
+                </div>
+
+                <div class="songs-find">
+                    <span>ИСКАТЬ В ИНТЕРНЕТЕ:</span>
+                    <a href="https://www.youtube.com/results?search_query=Murder+Drones+Original+Webseries+Soundtrack+AJ+DiSpirito" target="_blank" rel="noopener">YOUTUBE ↗</a>
+                    <a href="https://open.spotify.com/search/Murder%20Drones%20Original%20Webseries%20Soundtrack" target="_blank" rel="noopener">SPOTIFY ↗</a>
+                    <a href="https://www.deezer.com/search/Murder%20Drones%20AJ%20Dispirito" target="_blank" rel="noopener">DEEZER ↗</a>
+                </div>
+
+                <div class="likes-box">
+                    <h4>МОИ ЛЮБИМЫЕ ТРЕКИ <span id="likeCount">0</span></h4>
+                    <ul id="likeList"><li class="empty">Пока пусто: нажмите на сердце у любого трека.</li></ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== КЛИП ===== -->
+        <section id="mv">
+            <div class="wrap">
+                <p class="label">//// 03 // OFFICIAL MUSIC VIDEO</p>
+
+                <div class="player" id="player"></div>
+
+                <div class="player-links">
+                    <a href="https://www.youtube.com/watch?v=cEWQlcRYY3o" target="_blank" rel="noopener">ОТКРЫТЬ НА YOUTUBE ↗</a>
+                </div>
+
+                <div class="cards">
+                    <article class="card reveal">
+                        <span class="badge done">17.10.2025</span>
+                        <h2>FIGHT TIL' I'M GOOD ENOUGH</h2>
+                        <p>Анимированный клип студии Glitch совместно с The Living Tombstone. Режиссёры: Zachary и Micah Preciado.</p>
+                        <p class="meta">ОФИЦИАЛЬНЫЙ КЛИП</p>
+                    </article>
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="badge">АВТОРЫ</span>
+                        <h2>ПЕСНЯ И РАСКАДРОВКА</h2>
+                        <p>Песню написали Sam Haft и Yoav Landau, а раскадровку сделал AD Taeza.</p>
+                        <p class="meta">THE LIVING TOMBSTONE</p>
+                    </article>
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="badge">О ЧЁМ</span>
+                        <h2>СЮЖЕТ КЛИПА</h2>
+                        <p>Через год после финала N переживает, что «недостаточно хорош» для Uzi, пока на героев обрушивается новая зомби-зараза.</p>
+                        <p class="meta">СПОЙЛЕРЫ К ФИНАЛУ</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== СИНТЕЗАТОР ===== -->
+        <section id="synth">
+            <div class="wrap">
+                <p class="label">//// 04 // SOLVER SYNTH</p>
+
+                <div class="synth">
+                    <canvas id="scope" width="800" height="140" aria-label="Осциллограф: форма звука"></canvas>
+
+                    <div class="synth-bar">
+                        <label>ЗВУК
+                            <select id="wave">
+                                <optgroup label="КАК В СЕРИАЛЕ">
+                                    <option value="solver">SOLVER // ЛИД</option>
+                                    <option value="drone">ДРОН // БАС</option>
+                                    <option value="glitch">ГЛИТЧ</option>
+                                    <option value="pixel">ПИКСЕЛЬ // 8-BIT</option>
+                                </optgroup>
+                                <optgroup label="ПРОСТЫЕ ВОЛНЫ">
+                                    <option value="square">SQUARE</option>
+                                    <option value="sawtooth">SAW</option>
+                                    <option value="triangle">TRIANGLE</option>
+                                    <option value="sine">SINE</option>
+                                </optgroup>
+                            </select>
+                        </label>
+                        <button type="button" id="riff">▶ АВТО-РИФФ</button>
+                        <span class="synth-hint">Клавиши: A S D F G H J K</span>
+                    </div>
+
+                    <div class="pads" id="pads"></div>
+                </div>
+
+                <p class="note">Это маленький синтезатор, который издаёт звук прямо в браузере. Тембры сделаны в духе электронной музыки сериала: грубый лид с дисторшном, басовый «вобл», глитч и 8-бит, плюс эхо и реверберация. Самих мелодий из сериала в нём нет: нотный ряд и риф придуманы для этого сайта.</p>
+            </div>
+        </section>
+
+
+        <!-- ===== ФАКТЫ ===== -->
+        <section id="facts">
+            <div class="wrap">
+                <p class="label">//// 05 // MUSIC FACTS</p>
+
+                <div class="facts">
+                    <article class="fact reveal">
+                        <b>01</b>
+                        <h4>КОМПОЗИТОР</h4>
+                        <p>Музыку к Murder Drones написал AJ DiSpirito.</p>
+                    </article>
+                    <article class="fact reveal" style="--d:.1s">
+                        <b>02</b>
+                        <h4>ТРИ ТОМА</h4>
+                        <p>Саундтрек вышел тремя томами: Vol.1 в марте 2023, Vol.2 в августе 2023, дальше появился Vol.3.</p>
+                    </article>
+                    <article class="fact reveal" style="--d:.2s">
+                        <b>03</b>
+                        <h4>РУССКОЕ НАЗВАНИЕ</h4>
+                        <p>Один из треков первого тома называется «кукла». Doll в сериале, напомним, говорит по-русски.</p>
+                    </article>
+                    <article class="fact reveal">
+                        <b>04</b>
+                        <h4>ШУТЛИВЫЕ ТИТРЫ</h4>
+                        <p>Названия вроде «Gimme a Hand», «Gimme an Arm» и «Uuugghhh» подчёркивают чёрный юмор сериала.</p>
+                    </article>
+                    <article class="fact reveal" style="--d:.1s">
+                        <b>05</b>
+                        <h4>КЛИП ПОСЛЕ ФИНАЛА</h4>
+                        <p>17 октября 2025 студия выпустила клип «Fight Til' I'm Good Enough» с The Living Tombstone.</p>
+                    </article>
+                    <article class="fact reveal" style="--d:.2s">
+                        <b>06</b>
+                        <h4>ЖАНР</h4>
+                        <p>Сериал относят к комедийному хоррору и научной фантастике для взрослой аудитории: музыка подыгрывает и страху, и шуткам.</p>
+                    </article>
+                </div>
+
+                <p class="note">
+                    Данные о томах и треках взяты со страниц Deezer, AllMusic и Last.fm, а о клипе из Wikipedia.
+                    Треки пока не привязаны к сериям: источники этого не указывают, поэтому оценки музыки ставьте по собственному впечатлению.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 // MURDER DRONES DATABASE</p>
+        <p>МУЗЫКА ПРИНАДЛЕЖИТ ПРАВООБЛАДАТЕЛЯМ // <span>ФАНАТСКИЙ САЙТ</span></p>
+    </footer>
+
+    <script src="main.js" defer></script>
+    <script src="music.js" defer></script>
+    <script src="rain.js" defer></script>
+    <script src="lang-switch.js" defer></script>
+
+</body>
+</html>

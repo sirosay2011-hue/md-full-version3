@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABSOLUTE SOLVER // DATABASE</title>
+
+    <meta name="description" content="Фанатская база данных персонажей и дронов Murder Drones.">
+    <meta name="theme-color" content="#070808">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="solver_icon_40x40.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- не тирся в коде
+         сломаеш👌-->
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-symbol"><img class="imgg" src="solver_icon_40x40.png" alt="" width="40" height="40"></div>
+
+            <div>
+                <h2>ABSOLUTE SOLVER</h2>
+                <p>// DRONE DATABASE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#database">DATABASE</a>
+            <a href="#system">SYSTEM</a>
+            <a href="main.html">INFORMATION</a>
+        </nav>
+
+        <div class="online">
+            ● ONLINE
+        </div>
+
+    </header>
+
+
+    <!-- Главная -->
+    <section class="hero" id="home">
+
+        <canvas class="solver-rain" id="solverRain" aria-hidden="true"></canvas>
+
+        <div class="code-background">
+
+            //:absoluteSolver_translate<br>
+            //:absoluteSolver_rotate<br>
+            //:absoluteSolver_scale<br>
+            //:absoluteSolver_edit<br>
+            //:absoluteSolver_execute<br>
+            //:absoluteSolver_access<br>
+            //:absoluteSolver_core<br>
+            //:system_error_01101100<br>
+            //:unknown_entity<br>
+            //:terminateNode[0]<br>
+
+        </div>
+
+
+        <div class="hero-content">
+
+            <p class="mini-title">
+                COPPER-9 // CLASSIFIED DATABASE
+            </p>
+
+            <h1>
+                MURDER
+                <br>
+                <span>DRONES</span>
+            </h1>
+
+            <p class="description">
+                База данных персонажей и дронов.
+                Найди нужную информацию через поиск.
+            </p>
+
+            <a href="#database" class="main-button">
+                OPEN DATABASE →
+            </a>
+
+        </div>
+
+
+        <div class="solver">
+
+            <div class="circle circle-one"></div>
+            <div class="circle circle-two"></div>
+
+            <div class="solver-icon">
+                <img class="imgg" src="emblem_hex_centered_300x300.png" alt="">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- База -->
+    <section class="database" id="database">
+
+        <div class="database-title">
+
+            <div>
+                <p class="mini-title">
+                    DATABASE // SEARCH
+                </p>
+
+                <h2>
+                    DRONE ARCHIVE
+                </h2>
+            </div>
+
+            <div class="records">
+                RECORDS:
+                <span id="counter">0</span>
+            </div>
+
+        </div>
+
+
+        <!-- Поиск -->
+        <div class="search-container">
+
+            <div class="search">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search drone / character / ID..."
+                >
+
+                <span class="shortcut">
+                    CTRL + K
+                </span>
+
+            </div>
+
+
+            <!-- Фильтры -->
+            <div class="filters">
+
+                <button class="filter active" data-filter="all">
+                    ALL
+                </button>
+
+                <button class="filter" data-filter="worker">
+                    WORKER
+                </button>
+
+                <button class="filter" data-filter="disassembly">
+                    DISASSEMBLY
+                </button>
+
+                <button class="filter" data-filter="solver">
+                    SOLVER
+                </button>
+
+                <button class="filter" data-filter="human">
+                    HUMAN
+                </button>
+
+                <button class="filter" data-filter="animal">
+                    ANIMAL
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Карточки не трогат-->
+        <div class="cards" id="cards"></div>
+
+
+        <!-- Если ничего не найдено -->
+        <div id="noResults" class="no-results">
+
+            <div>⌁</div>
+
+            <h3>
+                NO RECORD FOUND
+            </h3>
+
+            <p>
+                Попробуй изменить поисковый запрос.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Система -->
+     <section class="about" id="system">
+
+        <div class="section-number">
+            03 // ФАНАТСКИЙ ПРОЕКТ
+        </div>
+
+        <h2>
+            COPPER-9
+        </h2>
+
+        <p>
+            Фанатский сайт по вселенной Murder Drones, анимационному сериалу
+            студии Glitch Productions. Действие происходит на планете Copper-9,
+            где Worker Drones выживают после появления Disassembly Drones
+            и Absolute Solver. Здесь собраны персонажи, дроны
+            и информация о них.
+        </p>
+
+        <div class="warning">
+            ⚠ ЭТО ФАНАТСКИЙ САЙТ
+        </div>
+
+    </section>
+
+   
+
+    <footer>
+
+        <p>
+            © 2026 // MURDER DRONES DATABASE
+        </p>
+
+        <p>
+            ABSOLUTE SOLVER //
+            <span>SYSTEM ACTIVE</span>
+        </p>
+
+    </footer>
+
+
+
+    <!-- ОКНО ИНФОРМАЦИИ -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+        <div class="modal-window">
+
+            <button
+                type="button"
+                class="close"
+                aria-label="Закрыть"
+                onclick="closeCard()"
+            >
+                ×
+            </button>
+
+
+            <p class="mini-title">
+                CLASSIFIED RECORD
+            </p>
+
+            <h2 id="modalTitle">
+                CHARACTER
+            </h2>
+
+            <div class="modal-line"></div>
+
+
+            <div class="modal-info">
+
+                <div>
+                    <span>DESIGNATION</span>
+                    <b id="modalDesignation">
+                        ---
+                    </b>
+                </div>
+
+                <div>
+                    <span>THREAT</span>
+                    <b id="modalThreat">
+                        ---
+                    </b>
+                </div>
+
+            </div>
+
+
+            <p
+                class="modal-description"
+                id="modalDescription"
+            >
+                ---
+            </p>
+
+
+            <div class="binary">
+                01000001 01000010 01010011<br>
+                01001111 01001100 01010101 01010100 01000101<br>
+                01010011 01001111 01001100 01010110 01000101 01010010
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js" defer></script>
+    <script src="info.js" defer></script>
+    <script src="easter-egg.js"></script>
+    <script src="advisor.js" defer></script>
+    <script src="lang-switch.js" defer></script>
+    <script src="advisor-qa.js" defer></script>
+    <script src="advisor-characters.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>СЮЖЕТ И РАЗБОРЫ // MURDER DRONES</title>
+    <meta name="description" content="Пересказы всех серий Murder Drones, видео, разборы персонажей и тайн, викторина. Внимание: спойлеры.">
+    <meta name="theme-color" content="#070808">
+
+    <script>document.documentElement.classList.add("js");</script>
+
+    <link rel="stylesheet" href="./main.css">
+    <link rel="stylesheet" href="./plot.css">
+    <link rel="icon" type="image/png" href="solver_icon_40x40.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;500&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="progress" aria-hidden="true"></div>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-symbol"><img class="imgg" src="./solver_icon_40x40.png" alt="" width="40" height="40"></div>
+
+            <div>
+                <h2>ABSOLUTE SOLVER</h2>
+                <p>// DRONE DATABASE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#top">HOME</a>
+            <a href="./index.html#database">DATABASE</a>
+            <a href="./main.html">INFORMATION</a>
+            <a href="#video" data-spy="video">VIDEO</a>
+            <a href="#episodes" data-spy="episodes">EPISODES</a>
+            <a href="#analysis" data-spy="analysis">ANALYSIS</a>
+            <a href="#quiz" data-spy="quiz">QUIZ</a>
+        </nav>
+
+        <div class="online">
+            ● ONLINE
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ===== ГЕРОЙ ===== -->
+        <div class="hero" id="top">
+            <div class="wrap">
+
+                <p class="label">//// STORY FILE // SPOILER ALERT</p>
+
+                <h1 class="plot-title">СЮЖЕТ <span>И РАЗБОРЫ</span></h1>
+                <h3 data-type="ВСЕ 8 СЕРИЙ // ВИДЕО // РАЗБОРЫ // ВИКТОРИНА">ВСЕ 8 СЕРИЙ // ВИДЕО // РАЗБОРЫ // ВИКТОРИНА</h3>
+
+                <p class="description">
+                    Пересказы всех серий Murder Drones, официальные видео, разборы героев и тайн
+                    сериала и мини-викторина. Пересказы по умолчанию свёрнуты, чтобы вы сами
+                    решали, когда открыть спойлеры.
+                </p>
+
+                <div class="spoiler-note">
+                    ⚠ Ниже есть <b>спойлеры</b>. Если вы ещё не досмотрели сериал, начните с раздела VIDEO.
+                </div>
+
+                <div class="stats">
+                    <div class="stat reveal">
+                        <b data-count="8">8</b>
+                        <span>СЕРИЙ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.1s">
+                        <b data-count="2021" data-from="2000">2021</b>
+                        <span>ПЕРВАЯ СЕРИЯ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.2s">
+                        <b data-count="2024" data-from="2000">2024</b>
+                        <span>ФИНАЛ</span>
+                    </div>
+                    <div class="stat reveal" style="--d:.3s">
+                        <b data-count="2">2</b>
+                        <span>ДОП. ВЫПУСКА</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- ===== ВИДЕО ===== -->
+        <section id="video">
+            <div class="wrap">
+                <p class="label">//// 01 // VIDEO</p>
+
+                <div class="player-tabs" id="playerTabs" role="tablist" aria-label="Выбор видео">
+                    <button type="button" class="active" role="tab" aria-selected="true" data-video="playlist">ВСЕ СЕРИИ (ПЛЕЙЛИСТ)</button>
+                    <button type="button" role="tab" aria-selected="false" data-video="ep4">СЕРИЯ 4: СИНДРОМ ХИЖИНЫ (CABIN FEVER)</button>
+                    <button type="button" role="tab" aria-selected="false" data-video="ep8">СЕРИЯ 8: АБСОЛЮТНЫЙ КОНЕЦ (ABSOLUTE END)</button>
+                    <button type="button" role="tab" aria-selected="false" data-video="mv">КЛИП: FIGHT TIL' I'M GOOD ENOUGH</button>
+                    <button type="button" role="tab" aria-selected="false" data-video="j">СПЕЦВЫПУСК: MEET J</button>
+                </div>
+
+                <div class="player" id="player" aria-live="polite"></div>
+
+                <div class="player-links">
+                    <a id="playerOpen" href="https://www.youtube.com/playlist?list=PLHovnlOusNLiJz3sm0d5i2Evwa2LDLdrg" target="_blank" rel="noopener">ОТКРЫТЬ НА YOUTUBE ↗</a>
+                    <a href="https://www.glitchprod.com/murder-drones" target="_blank" rel="noopener">САЙТ GLITCH ↗</a>
+                </div>
+
+                <p class="note">
+                    Видео принадлежит студии Glitch Productions и загружается напрямую с официального канала GLITCH.
+                    В плейлисте можно выбрать любую серию. Весь сериал с 16 мая 2025 года есть и на Prime Video.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- ===== ЭПИЗОДЫ ===== -->
+        <section id="episodes">
+            <div class="wrap">
+                <p class="label">//// 02 // EPISODE GUIDE</p>
+
+                <div class="ep-tools">
+                    <span>⚠ ПЕРЕСКАЗЫ СОДЕРЖАТ СПОЙЛЕРЫ</span>
+                    <div>
+                        <button type="button" id="openAll">РАСКРЫТЬ ВСЕ</button>
+                        <button type="button" id="closeAll">СКРЫТЬ ВСЕ</button>
+                    </div>
+                </div>
+
+                <div class="ep-list">
+
+                    <details class="ep" id="ep1">
+                        <summary>
+                            <b>01</b>
+                            <span class="ep-name">Пилот (Pilot)<small>29.10.2021</small></span>
+                            <em>Uzi строит оружие против Murder Drones и встречает того, кого не должна была встретить.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Колонию на планете Copper 9 накрыл коллапс ядра: людей больше нет, остались рабочие дроны (Worker Drones). Трое Disassembly Drones, N, V и J, уничтожают рабочих, а выжившие прячутся в бункере, который укрепил Khan Doorman.</p>
+                            <p>Его дочь Uzi уходит за деталями для рельсотрона и пробует оружие на N: он регенерирует, но теряет память и зрение. N принимает Uzi за новую напарницу, пока J не возвращает ему память. Он проникает в бункер и нападает на Uzi, но Khan закрывает перед ними дверь, чтобы защитить остальных.</p>
+                            <p>J ставит N вирус за вопросы о директиве. Uzi чинит N, и вместе они не дают остальным разрушить колонию: J уничтожена, V схвачена. Обиженная на отца, Uzi уходит с N и V и клянётся отомстить людям Земли.</p>
+                            <div class="ep-watch">
+                                <a href="https://www.youtube.com/results?search_query=MURDER+DRONES+Pilot+GLITCH" target="_blank" rel="noopener">НАЙТИ НА YOUTUBE ↗</a>
+                                <button type="button" data-play="playlist">ПЛЕЙЛИСТ В ПЛЕЕРЕ</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep2">
+                        <summary>
+                            <b>02</b>
+                            <span class="ep-name">Сердцебиение (Heartbeat)<small>18.11.2022</small></span>
+                            <em>В колонии происходит нечто странное, и Uzi возвращается из изгнания.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Из останков J вырастает её мутировавшее сердце, превращается в червеобразного монстра и поглощает рабочих дронов. Одноклассник Thad рассказывает об этом Uzi, и она с N возвращается, чтобы разобраться.</p>
+                            <p>Они узнают о программе «перезагрузки» Absolute Solver, чей символ начинает проступать на месте правого глаза Uzi. Uzi решает, что J использует Solver, чтобы восстановиться за счёт поглощённых дронов. Червеобразный Solver нападает на них и называет J и остальных своими марионетками, а потом показывает жуткие голограммы, в том числе где он убивает Khan.</p>
+                            <p>N спасает Uzi, когда её рельсотрон взрывается и Solver исчезает. Испуганная правдой о природе Disassembly Drones, Uzi отталкивает N и возвращается к Khan.</p>
+                            <div class="ep-watch">
+                                <a href="https://www.youtube.com/results?search_query=MURDER+DRONES+Episode+2+Heartbeat+GLITCH" target="_blank" rel="noopener">НАЙТИ НА YOUTUBE ↗</a>
+                                <button type="button" data-play="playlist">ПЛЕЙЛИСТ В ПЛЕЕРЕ</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep3">
+                        <summary>
+                            <b>03</b>
+                            <span class="ep-name">Выпускной бал (The Promening)<small>17.02.2023</small></span>
+                            <em>Школьный выпускной оборачивается ловушкой.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Doll и Lizzy зовут Uzi на преображение к школьному выпускному. Но Uzi понимает, что Doll охотится за кандидатками в королевы бала, которые пропадают, а Lizzy, подружившаяся с V, готовит план впустить её в бункер. N отказывается участвовать в плане V перебить гостей бала ради питания, и V идёт одна.</p>
+                            <p>Uzi и N мирятся и едут на бал. V коронуют королевой: это ловушка Doll, которая мстит V за убийство своих родителей. Uzi и N спасают V, преодолев «меняющие реальность» силы Solver у Doll, а V стреляет в Doll. Позже Doll регенерирует и нападает снова, но убегает, когда Uzi впервые проявляет собственные силы Solver.</p>
+                            <p>Тем временем на Copper 9 прибывают техник JC Jenson Tessa Elliot и клон J для «технического обслуживания».</p>
+                            <div class="ep-watch">
+                                <a href="https://www.youtube.com/results?search_query=MURDER+DRONES+Episode+3+The+Promening+GLITCH" target="_blank" rel="noopener">НАЙТИ НА YOUTUBE ↗</a>
+                                <button type="button" data-play="playlist">ПЛЕЙЛИСТ В ПЛЕЕРЕ</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep4">
+                        <summary>
+                            <b>04</b>
+                            <span class="ep-name">Синдром хижины (Cabin Fever)<small>07.04.2023</small></span>
+                            <em>Школьная экскурсия в заброшенный лагерь.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Uzi отправляется в заброшенный лагерь Camp 98.7, чтобы выяснить, что значат ошейники, связанные с её матерью Nori. Её класс везут туда на экскурсию, а N и V работают надзирателями, делая вид, что ищут Doll.</p>
+                            <p>Uzi находит keybug: золотого робота-таракана, который включает лифт в лабораториях Cabin Fever Labs. Когда она возвращается в лагерь, испуганный одноклассник стреляет в неё из лука, и её Solver превращает стрелу в живую органическую массу. В домике у Uzi вырастают мясистые крылья и хвост, похожие на те, что у Disassembly Drones.</p>
+                            <p>N находит видеокассету «Zombie Drones», и к нему возвращаются подавленные воспоминания. Охваченная тягой к дроновому маслу, Uzi убивает нескольких одноклассников и сражается с V, пока N не возвращает её в норму. Выжившие уезжают, захватив keybug и кассету.</p>
+                            <div class="ep-watch">
+                                <button type="button" class="primary" data-play="ep4">СМОТРЕТЬ В ПЛЕЕРЕ ▶</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep5">
+                        <summary>
+                            <b>05</b>
+                            <span class="ep-name">Дом (Home)<small>09.06.2023</small></span>
+                            <em>Путешествие в прошлое N.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>N заново проживает вытесненные воспоминания: когда-то он был рабочим дроном-слугой в особняке Tessa вместе с V, J и «зомби»-дроном Cyn. Uzi взламывает сознание N и V, находящихся в коме, чтобы Cyn, носитель Solver и администратор Disassembly Drones, не стёрла им память.</p>
+                            <p>С помощью Tessa и J из прошлого Uzi и N уходят от мутировавшей V и открывают подвал особняка. Там выясняется, что Cyn убила N и перестроила его в «живого мёртвого» Disassembly Drone вместе с V и J. Взлом прерывает Doll и забирает keybug, который Uzi неохотно отдаёт, чтобы спасти N и V.</p>
+                            <p>Cyn из прошлого убивает людей в особняке, а нынешняя Cyn пытается через V «лоботомировать» N, но N возвращает V в чувство, и Uzi перехватывает администрирование Cyn. Doll приносит keybug Tessa и J на замёрзшее озеро у Camp 98.7, где их находят Uzi, N и V.</p>
+                            <div class="ep-watch">
+                                <a href="https://www.youtube.com/results?search_query=MURDER+DRONES+Episode+5+Home+GLITCH" target="_blank" rel="noopener">НАЙТИ НА YOUTUBE ↗</a>
+                                <button type="button" data-play="playlist">ПЛЕЙЛИСТ В ПЛЕЕРЕ</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep6">
+                        <summary>
+                            <b>06</b>
+                            <span class="ep-name">Тупик (Dead End)<small>18.08.2023</small></span>
+                            <em>Спуск в заброшенную лабораторию.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Tessa и J объединяются с командой Uzi и раскрывают, что именно Cyn отправила Disassembly Drones на Copper 9. Doll забирает keybug обратно и в одиночку входит в Cabin Fever Labs, а группа бежит за ней, оставив J охранять корабль Tessa.</p>
+                            <p>В лаборатории героев ловят Alice и Beau, каннибалы-подопытные из числа рабочих дронов, которые с помощью похожих на велоцирапторов Sentinels убили остальных подопытных и вторгавшихся Disassembly Drones. Во время побега Tessa наедине говорит N, что Cyn уже уничтожила Землю, и просит его спасти вселенную, а не Uzi: чем больше Uzi использует Solver, тем больше ей грозит захват Cyn.</p>
+                            <p>Sentinels убивают Alice и Beau, а Doll запирает группу в коридоре у лифта ещё с несколькими Sentinels и спускается глубже, повредив лифт. Когда остальные оказываются в ловушке внутри лифта, V остаётся снаружи и обрывает тросы, спасая их, пока Sentinels окружают её.</p>
+                            <div class="ep-watch">
+                                <a href="https://www.youtube.com/results?search_query=MURDER+DRONES+Episode+6+Dead+End+GLITCH" target="_blank" rel="noopener">НАЙТИ НА YOUTUBE ↗</a>
+                                <button type="button" data-play="playlist">ПЛЕЙЛИСТ В ПЛЕЕРЕ</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep7">
+                        <summary>
+                            <b>07</b>
+                            <span class="ep-name">Судный день (Mass Destruction)<small>29.03.2024</small></span>
+                            <em>Всё летит в пропасть.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Обвал, вызванный Solver Uzi, разделяет Uzi, N и Tessa. N находит разумное сердце Nori: у неё есть «патч» на флешке в форме креста, чтобы «изгонять» Solver из носителей. Cyn убивает Doll, которая требовала патч у Tessa, а Tessa идёт за умирающей Doll в собор, где находит и атакует Uzi.</p>
+                            <p>N обезглавливает Tessa и отдаёт флешку Uzi, но Cyn овладевает Uzi и уничтожает её. Uzi приходит в себя, когда N провоцирует её и Nori на перепалку, признаваясь, что они с Uzi «тусуются вместе». При этом Uzi случайно пинает Nori в яму, ведущую в ядро Copper 9.</p>
+                            <p>Tessa приставляет голову обратно и признаётся, что она Cyn, которая с прибытия на Copper 9 маскировалась под Tessa, надев на себя её труп. Cyn съедает сердце Doll и утаскивает Uzi и N в яму. Наверху J, уничтожившая по приказу Cyn посадочные капсулы Disassembly Drones, сталкивается с Khan, Thad и Lizzy и роняет ключ от корабля в пропасть. Прежде чем упасть, Uzi швыряет N в безопасное место вместе с ключом, а сама приходит в себя в космосе, увидев оголённое ядро планеты.</p>
+                            <div class="ep-watch">
+                                <a href="https://www.youtube.com/results?search_query=MURDER+DRONES+Episode+7+Mass+Destruction+GLITCH" target="_blank" rel="noopener">НАЙТИ НА YOUTUBE ↗</a>
+                                <button type="button" data-play="playlist">ПЛЕЙЛИСТ В ПЛЕЕРЕ</button>
+                            </div>
+                        </div>
+                    </details>
+
+                    <details class="ep" id="ep8">
+                        <summary>
+                            <b>08</b>
+                            <span class="ep-name">Абсолютный конец (Absolute End)<small>23.08.2024</small></span>
+                            <em>Финальная битва.</em>
+                        </summary>
+                        <div class="ep-body">
+                            <p>Cyn слилась с Copper 9 и начинает поглощать обломки планеты. Uzi встречает Nori, которая объясняет, что Solver можно остановить, уничтожив сердце Cyn. N спасает Uzi на корабле Cyn, который Cyn уничтожает, и пока они падают к планете, Uzi и N признаются в своих чувствах.</p>
+                            <p>J открывает, что служит Cyn, и нападает на Khan, Thad и Lizzy, но вмешивается V верхом на приручённом Sentinel. В бою с Cyn N и V сбрасывают J в пропасть, а Uzi учится сопротивляться взломам Cyn и вырывает ей сердце, отчего тело Cyn плавится.</p>
+                            <p>Когда Solver Uzi не может уничтожить сердце, она его проглатывает: так Uzi получает способности Solver, но остаётся собой. Дроны возвращаются к обычной жизни, N и V поселяются в бункере, проходят похороны Doll, J чинит корабль, а сознание Cyn, живущее теперь в хвосте Uzi, безобидно донимает её.</p>
+                            <div class="ep-watch">
+                                <button type="button" class="primary" data-play="ep8">СМОТРЕТЬ В ПЛЕЕРЕ ▶</button>
+                            </div>
+                        </div>
+                    </details>
+
+                </div>
+
+                <p class="note">Пересказы написаны по материалам Wikipedia и официального сайта Glitch, своими словами. Названия серий и героев оставлены на английском, как в оригинале.</p>
+            </div>
+        </section>
+
+
+        <!-- ===== ХРОНОЛОГИЯ ===== -->
+        <section id="storyline">
+            <div class="wrap">
+                <p class="label">//// 03 // STORY TIMELINE</p>
+
+                <div class="timeline">
+                    <div class="event reveal">
+                        <time>ДО СЕРИАЛА</time>
+                        <p>Copper 9 принадлежит корпорации JC Jenson. Рабочие дроны добывают ресурсы, а потом коллапс ядра уничтожает на планете всю биологическую жизнь, включая людей.</p>
+                    </div>
+                    <div class="event reveal">
+                        <time>PILOT</time>
+                        <p>Три Disassembly Drones вторгаются на планету. Uzi знакомится с N, а Khan закрывает перед ней дверь.</p>
+                    </div>
+                    <div class="event reveal">
+                        <time>HEARTBEAT // THE PROMENING</time>
+                        <p>Появляется Absolute Solver. Doll мстит V, а у Uzi проявляются собственные силы Solver. На планету прибывают Tessa и клон J.</p>
+                    </div>
+                    <div class="event reveal">
+                        <time>CABIN FEVER // HOME</time>
+                        <p>Силы Uzi выходят из-под контроля. Раскрывается прошлое N, V и J: они были слугами, а Cyn превратила их в Disassembly Drones.</p>
+                    </div>
+                    <div class="event reveal">
+                        <time>DEAD END</time>
+                        <p>Группа спускается в Cabin Fever Labs, где живут Sentinels. Выясняется, что Земля уже уничтожена.</p>
+                    </div>
+                    <div class="event reveal">
+                        <time>MASS DESTRUCTION</time>
+                        <p>Tessa оказывается Cyn в маскировке. Cyn утаскивает Uzi и N в ядро планеты.</p>
+                    </div>
+                    <div class="event reveal">
+                        <time>ABSOLUTE END</time>
+                        <p>Финальная битва: Uzi вырывает сердце Cyn и проглатывает его. Дроны возвращаются к жизни, а сознание Cyn остаётся в хвосте Uzi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== РАЗБОРЫ ===== -->
+        <section id="analysis">
+            <div class="wrap">
+                <p class="label">//// 04 // ANALYSIS</p>
+
+                <div class="analysis">
+
+                    <details class="an reveal">
+                        <summary><span class="tag">ПО СЮЖЕТУ</span><h4>Кто такая Cyn</h4></summary>
+                        <p>Cyn — рабочий дрон, администратор системы Disassembly Drones и главный носитель Absolute Solver. В серии «Дом» выясняется, что Cyn убила N и перестроила его, как и V с J, в «живого мёртвого» Disassembly Drone, а в «Тупике» выясняется, что именно она отправила дронов на Copper 9. В «Судном дне» она открывается как «Tessa»: всё это время Cyn носила на себе труп настоящей Tessa.</p>
+                    </details>
+
+                    <details class="an reveal" style="--d:.1s">
+                        <summary><span class="tag">ПО СЮЖЕТУ</span><h4>Почему Uzi опасна даже для самой себя</h4></summary>
+                        <p>Силы Solver у Uzi проявляются сначала против Doll в «Выпускном балу», а в «Синдроме хижины» выходят из-под контроля: стрела превращается в живую массу, у Uzi вырастают крылья и хвост. В «Тупике» Tessa предупреждает N, что чем чаще Uzi использует Solver, тем легче Cyn её захватить. В «Судном дне» Cyn действительно овладевает Uzi на время.</p>
+                    </details>
+
+                    <details class="an reveal" style="--d:.2s">
+                        <summary><span class="tag">ПО СЮЖЕТУ</span><h4>Семья Doorman</h4></summary>
+                        <p>Khan Doorman построил гидравлические двери колонии и руководит её обороной. Его решение закрыть дверь перед дочерью в «Пилоте» запускает всю историю. Nori Doorman, мать Uzi, одна из носителей Solver: в «Судном дне» её разумное сердце хранит патч для «изгнания» Solver, а в финале Nori объясняет, как остановить Cyn.</p>
+                    </details>
+
+                    <details class="an reveal">
+                        <summary><span class="tag">ПО СЮЖЕТУ</span><h4>Doll и её месть</h4></summary>
+                        <p>Doll говорит по-русски и мстит V за убийство своих родителей. В «Выпускном балу» она устраивает ловушку на выпускном и использует силы Solver, а в «Тупике» в одиночку уходит в лабораторию с keybug. В «Судном дне» её убивает Cyn, а в финале дроны устраивают похороны Doll.</p>
+                    </details>
+
+                    <details class="an reveal" style="--d:.1s">
+                        <summary><span class="tag">ПО СЮЖЕТУ</span><h4>Cabin Fever Labs и Sentinels</h4></summary>
+                        <p>Лаборатории Cabin Fever Labs связаны с Solver: туда ведёт лифт, который включает keybug. Внутри живут Sentinels, роботы, похожие на велоцирапторов, и двое подопытных, Alice и Beau, которые использовали их для убийства остальных. Позже V приручает одного Sentinel и в финале едет на нём в бой.</p>
+                    </details>
+
+                    <details class="an reveal" style="--d:.2s">
+                        <summary><span class="tag">ПО СЮЖЕТУ</span><h4>Финал и цена силы</h4></summary>
+                        <p>Solver Uzi не может уничтожить сердце Cyn, поэтому она его проглатывает. Так Uzi получает силы Solver, но сохраняет себя, а сознание Cyn остаётся в её хвосте и лишь безобидно донимает героиню. Это закрывает историю, но оставляет вопрос о том, чем обернётся такая сила.</p>
+                    </details>
+
+                    <details class="an reveal">
+                        <summary><span class="tag">О СЕРИАЛЕ</span><h4>Как сделан Murder Drones</h4></summary>
+                        <p>Сериал придумал, написал и срежиссировал Лиам Викерс; студия Glitch Productions выпустила его на YouTube. Анимация сделана в Autodesk Maya и Unreal Engine. Вдохновением, по словам Викерса, стали «Зим-захватчик» (Invader Zim) и «Секретные материалы» (The X-Files), а сам сериал он называет «любовным письмом к жанру ужасов». Серии получили награды Webby, а Elsie Lovelock выиграла One Voice Award UK 2023 за роль Uzi.</p>
+                    </details>
+
+                    <details class="an reveal" style="--d:.1s">
+                        <summary><span class="tag">ДЛЯ ОБСУЖДЕНИЯ</span><h4>Вопросы без правильного ответа</h4></summary>
+                        <p>Это мнения, а не факты, поэтому ответы у каждого свои:</p>
+                        <ul>
+                            <li>Был ли Khan прав, закрыв дверь перед Uzi?</li>
+                            <li>Можно ли было спасти Doll?</li>
+                            <li>Что для Uzi значит жить с силой Solver и голосом Cyn в хвосте?</li>
+                            <li>Кто на самом деле отвечает за гибель людей: Cyn, JC Jenson или Solver?</li>
+                        </ul>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== ДОПОЛНИТЕЛЬНО ===== -->
+        <section id="extra">
+            <div class="wrap">
+                <p class="label">//// 05 // EXTRA</p>
+
+                <div class="cards">
+                    <article class="card reveal">
+                        <span class="badge done">17.10.2025</span>
+                        <h2>FIGHT TIL' I'M GOOD ENOUGH</h2>
+                        <p>Анимированный клип Glitch совместно с The Living Tombstone. Через год после финала N переживает, что «недостаточно хорош» для Uzi, а Cyn запускает новую зомби-заразу.</p>
+                        <p class="meta">МУЗЫКАЛЬНЫЙ ВИДЕОКЛИП</p>
+                    </article>
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="badge done">17.07.2026</span>
+                        <h2>MEET J</h2>
+                        <p>Короткий выпуск к новой линейке мерча: J снимает обучающее видео о буднях команды N, V и J до событий «Пилота».</p>
+                        <p class="meta">СПЕЦВЫПУСК</p>
+                    </article>
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="badge">КОМИКС</span>
+                        <h2>GRAPHIC NOVEL</h2>
+                        <p>Графический роман по сериалу от Oni Press. Kickstarter стартовал 8 сентября 2025 года, а первый выпуск вышел в феврале 2026.</p>
+                        <p class="meta">ONI PRESS</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== ВИКТОРИНА ===== -->
+        <section id="quiz">
+            <div class="wrap">
+                <p class="label">//// 06 // QUIZ</p>
+
+                <div class="quiz" id="quizBox">
+                    <div class="quiz-top">
+                        <span id="quizCount">ВОПРОС 1 / 6</span>
+                        <span id="quizScore">ОЧКИ: 0</span>
+                    </div>
+                    <div class="quiz-bar"><i id="quizBar"></i></div>
+                    <h4 id="quizQuestion">Загрузка...</h4>
+                    <div class="quiz-options" id="quizOptions"></div>
+                    <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+                    <button type="button" class="quiz-next" id="quizNext" hidden>ДАЛЬШЕ →</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 // MURDER DRONES DATABASE</p>
+        <p>ИСТОЧНИКИ: WIKIPEDIA, GLITCH // <span>ФАНАТСКИЙ САЙТ</span></p>
+    </footer>
+
+    <script src="./main.js" defer></script>
+    <script src="./plot.js" defer></script>
+    <script src="./rain.js" defer></script>
+    <script src="lang-switch.js" defer></script>
+
+</body>
+</html>

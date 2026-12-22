@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>//: hidden node</title>
+    <meta name="theme-color" content="#070808" />
+    <link rel="icon" type="image/png" href="solver_icon_40x40.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #070808;
+        --panel: #0d0606;
+        --red: #ff2a4d;
+        --red-dim: #8a1a2c;
+        --red-soft: #ff6b80;
+        --gutter: #4a1520;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--red);
+        font:
+          15px "Share Tech Mono",
+          "Courier New",
+          monospace;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background: repeating-linear-gradient(
+          0deg,
+          rgba(255, 42, 77, 0.05) 0 1px,
+          transparent 1px 3px
+        );
+      }
+      .term {
+        width: 100%;
+        max-width: 680px;
+        border: 1px solid var(--red-dim);
+        background: var(--panel);
+        box-shadow: 0 0 40px rgba(255, 42, 77, 0.25);
+      }
+      .bar {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 14px;
+        border-bottom: 1px solid var(--red-dim);
+        font-size: 12px;
+        color: var(--red-soft);
+        letter-spacing: 0.1em;
+      }
+      .code {
+        padding: 14px 0;
+        overflow-x: auto;
+        min-height: 300px;
+      }
+      .line {
+        display: flex;
+        line-height: 1.75;
+        white-space: pre;
+      }
+      .num {
+        flex: 0 0 44px;
+        text-align: right;
+        padding-right: 14px;
+        color: var(--gutter);
+        user-select: none;
+      }
+      .txt {
+        padding-right: 14px;
+        text-shadow: 0 0 6px rgba(255, 42, 77, 0.6);
+      }
+      .comment {
+        color: var(--red-dim);
+        text-shadow: none;
+      }
+      .kw {
+        color: #fff;
+        text-shadow:
+          1px 0 var(--red),
+          -1px 0 #00e5ff;
+      }
+      .cursor {
+        display: inline-block;
+        width: 8px;
+        height: 1em;
+        background: var(--red);
+        vertical-align: -2px;
+        animation: blink 1s steps(1) infinite;
+      }
+      @keyframes blink {
+        50% {
+          opacity: 0;
+        }
+      }
+      .back {
+        display: block;
+        padding: 12px 14px;
+        border-top: 1px solid var(--red-dim);
+        color: var(--red);
+        text-decoration: none;
+        opacity: 0;
+        transition: opacity 1s;
+      }
+      .back.show {
+        opacity: 1;
+      }
+      .back:hover {
+        background: rgba(255, 42, 77, 0.1);
+      }
+      .back:focus-visible {
+        outline: 2px solid var(--red-soft);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="term">
+      <div class="bar"><span>solver.sys</span><span>● NODE 0x00</span></div>
+      <div class="code" id="code"></div>
+      <a href="index.html" class="back" id="back"
+        >return; // ← вернуться в базу данных</a
+      >
+    </div>
+    <script>
+      // тип строки: c = комментарий, k = ключевая команда, обычная — без метки
+      const lines = [
+        ["c", "// подключение к узлу 0x00..."],
+        ["", "bypass(security.layer[0]);   // OK"],
+        ["k", "//:absoluteSolver_access"],
+        ["", ""],
+        ["", 'visitor.status = "FOUND_HIDDEN_PAGE";'],
+        ["c", "// немногие доходят сюда."],
+        ["", "log.save(visitor);"],
+        ["", ""],
+        ["k", "if (access === GRANTED) {"],
+        ["", '    hint("↑ ↑ ↓ ↓ ← → ← → B A");'],
+        ["", '    warn("не смотри на экран без движения");'],
+        ["k", "}"],
+        ["", ""],
+        ["c", "// they are watching"],
+      ];
+
+      const code = document.getElementById("code");
+      const cursor = document.createElement("span");
+      cursor.className = "cursor";
+      let row = 0,
+        col = 0,
+        txt;
+
+      function newLine() {
+        const line = document.createElement("div");
+        line.className = "line";
+        const num = document.createElement("span");
+        num.className = "num";
+        num.textContent = row + 1;
+        txt = document.createElement("span");
+        const type = lines[row][0];
+        txt.className =
+          "txt" + (type === "c" ? " comment" : type === "k" ? " kw" : "");
+        line.append(num, txt);
+        code.append(line);
+        txt.after(cursor);
+      }
+
+      newLine();
+      const timer = setInterval(() => {
+        const str = lines[row][1];
+        if (col < str.length) {
+          txt.textContent = str.slice(0, ++col);
+          return;
+        }
+        row++;
+        col = 0;
+        if (row >= lines.length) {
+          clearInterval(timer);
+          document.getElementById("back").classList.add("show");
+          return;
+        }
+        newLine();
+      }, 30);
+    </script>
+    <script src="lang-switch.js" defer></script>
+  </body>
+</html>

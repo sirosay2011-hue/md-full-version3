@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#070808" />
+
+    <title>SOLV GAME // ABSOLUTE SOLVER</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./games.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <div class="logo-symbol">
+          <img class="imgg" src="./solver_icon_40x40.png" alt="" />
+        </div>
+        <div>
+          <h2>ABSOLUTE SOLVER</h2>
+          <p>// DRONE DATABASE</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#home">HOME</a>
+        <a href="./index.html">DATABASE</a>
+        <a href="#system">SYSTEM</a>
+        <a href="./main.html">INFORMATION</a>
+      </nav>
+
+      <div class="online"><span class="dot"></span> ONLINE</div>
+    </header>
+
+    <main class="game-section">
+      <div class="game">
+        <h1 class="hh">
+          <img src="./solver_icon_40x40.png" alt="" />
+          <span>SOLV GAME</span>
+        </h1>
+
+        <!-- СТАТИСТИКА -->
+        <div class="hud" aria-live="polite">
+          <div class="hud-item">
+            <span class="hud-label">СЧЁТ</span>
+            <span class="hud-value" id="score">0</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">РЕКОРД</span>
+            <span class="hud-value" id="best">0</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">УРОВЕНЬ</span>
+            <span class="hud-value" id="level">1</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">ДЛИНА</span>
+            <span class="hud-value" id="length">5</span>
+          </div>
+        </div>
+
+        <!-- ИГРОВОЕ ПОЛЕ -->
+        <div class="board" id="board">
+          <canvas id="game" width="400" height="400"></canvas>
+
+          <div class="overlay" id="overlay">
+            <div class="overlay-box">
+              <h2 id="overlayTitle">SOLV GAME</h2>
+              <p id="overlayText">Съешь Uzi — стань длиннее!</p>
+              <button id="overlayBtn" type="button">START</button>
+              <small id="overlayHint">SPACE / ENTER</small>
+            </div>
+          </div>
+        </div>
+
+        <h2 id="message">Нажми SPACE чтобы начать</h2>
+
+        <!-- НАСТРОЙКИ -->
+        <div class="panel">
+          <div class="modes" id="modes" role="radiogroup" aria-label="Режим игры">
+            <button type="button" class="mode-btn" data-mode="classic" role="radio">КЛАССИКА</button>
+            <button type="button" class="mode-btn" data-mode="crates" role="radio">ЯЩИКИ</button>
+            <button type="button" class="mode-btn" data-mode="food" role="radio">МНОГО ЕДЫ</button>
+            <button type="button" class="mode-btn" data-mode="chaos" role="radio">ХАОС</button>
+          </div>
+
+          <div class="speed-control">
+            <label for="speed">SPEED:</label>
+            <input type="range" id="speed" min="1" max="10" value="5" />
+            <span id="speedValue">5</span>
+          </div>
+
+          <div class="toggles">
+            <label class="toggle">
+              <input type="checkbox" id="optWrap" />
+              <span>ПРОХОД СКВОЗЬ СТЕНЫ</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="optGrid" checked />
+              <span>СЕТКА</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" id="optSound" checked />
+              <span>ЗВУК</span>
+            </label>
+          </div>
+
+          <div class="buttons">
+            <button id="pauseBtn" type="button">PAUSE</button>
+            <button id="restartBtn" type="button">RESTART</button>
+          </div>
+        </div>
+
+        <!-- МОБИЛЬНОЕ УПРАВЛЕНИЕ -->
+        <div class="mobile-controls" id="mobileControls">
+          <button class="up" data-dir="UP" aria-label="Вверх">▲</button>
+          <div class="middle-controls">
+            <button data-dir="LEFT" aria-label="Влево">◀</button>
+            <button data-dir="DOWN" aria-label="Вниз">▼</button>
+            <button data-dir="RIGHT" aria-label="Вправо">▶</button>
+          </div>
+        </div>
+
+        <p class="help">
+          <b>Управление:</b> стрелки или <b>WASD</b> — движение &nbsp;·&nbsp;
+          <b>SPACE</b> — старт / пауза &nbsp;·&nbsp; <b>R</b> — заново
+          &nbsp;·&nbsp; <b>M</b> — звук<br />
+          На телефоне: свайп по полю или кнопки.
+          Золотой шар даёт <b>+50</b>, но быстро исчезает!<br />
+          <b>Режимы:</b> в «ЯЩИКАХ» в начале каждого уровня на поле появляются ящики — не врежься.
+          У каждого режима свой рекорд.
+        </p>
+      </div>
+    </main>
+
+    <script src="./games.js"></script>
+  </body>
+</html>

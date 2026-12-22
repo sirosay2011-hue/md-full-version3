@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABSOLUTE SOLVER // SYSTEM FILE</title>
+    <meta name="description" content="Что такое Absolute Solver в Murder Drones">
+    <meta name="theme-color" content="#070808">
+
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="icon" type="image/png" href="solver_icon_40x40.png">
+
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="solv.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@400;500&family=Russo+One&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="progress" aria-hidden="true"></div>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <div class="logo-symbol">
+                <img class="imgg" src="solver_icon_40x40.png" alt="" width="40" height="40">
+            </div>
+
+            <div>
+                <h2>ABSOLUTE SOLVER</h2>
+                <p>// DRONE DATABASE</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#top">HOME</a>
+            <a href="index.html">DATABASE</a>
+            <a href="#what" data-spy="what">WHAT</a>
+            <a href="#how" data-spy="how">HOW</a>
+            <a href="#hosts" data-spy="hosts">HOSTS</a>
+            <a href="#null" data-spy="null">NULL</a>
+            <a href="#terminal" data-spy="terminal">TERMINAL</a>
+        </nav>
+
+        <div class="online">
+            ● ONLINE
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <div class="hero" id="top">
+            <div class="wrap hero-grid">
+
+                <div class="hero-text">
+                    <p class="label">//// SYSTEM FILE // CLASSIFIED</p>
+
+                    <h1 class="glitch" data-text="ABSOLUTE SOLVER">ABSOLUTE SOLVER</h1>
+
+                    <h3 data-type="UNKNOWN // SENTIENT PROGRAM // DO NOT EXECUTE">
+                        UNKNOWN // SENTIENT PROGRAM // DO NOT EXECUTE
+                    </h3>
+
+                    <p class="description">
+                        Absolute Solver — загадочная программа из мира Murder Drones.
+                        Она заражает дронов, наделяет их силами, похожими на управление реальностью,
+                        и стоит за многими событиями на Copper-9. Ниже собрано всё,
+                        что известно из сериала и вики.
+                    </p>
+
+                    <div class="boot">
+                        <p style="--i:0">&gt; scan: copper-9 ........ <b>OK</b></p>
+                        <p style="--i:1">&gt; signal: absolute_solver ........ <b>DETECTED</b></p>
+                        <p style="--i:2">&gt; hosts: cyn, doll, uzi ........ <b>ACTIVE</b></p>
+                        <p style="--i:3">&gt; status: <b>DO NOT EXECUTE</b><span class="cursor">_</span></p>
+                    </div>
+
+                    <a class="button" href="#how">КАК ЭТО РАБОТАЕТ ↓</a>
+                </div>
+
+                <div class="orb" aria-hidden="true">
+                    <div class="ring r1"></div>
+                    <div class="ring r2"></div>
+                    <div class="ring r3"></div>
+
+                    <img class="orb-img"
+                         src="emblem_hex_centered_300x300.png"
+                         alt=""
+                         onerror="this.remove()">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- WHAT -->
+        <section id="what">
+            <div class="wrap">
+                <p class="label">//// 01 // WHAT IS IT</p>
+
+                <div class="cards">
+
+                    <article class="card reveal">
+                        <span class="badge">ПРОГРАММА</span>
+                        <h2>ЧТО ЭТО</h2>
+                        <p>Компьютерная программа, которую в обзорах и вики называют ИИ.
+                            Она умеет заражать дронов и давать им необычные силы.</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="badge">ПРЕДЫСТОРИЯ</span>
+                        <h2>ОТКУДА ВЗЯЛОСЬ</h2>
+                        <p>Copper-9 был последним оплотом людей в борьбе с Solver.
+                            Чтобы найти способ победить его, дронов заражали намеренно, как подопытных.</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="badge">ЛАБОРАТОРИЯ</span>
+                        <h2>ГДЕ ЭТО ДЕЛАЛИ</h2>
+                        <p>Лаборатории Cabin Fever Labs находились в арендованном соборе.
+                            Там Solver добавляли в код Worker Drones и записывали, что с ними происходит.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW -->
+        <section id="how">
+            <div class="wrap">
+                <p class="label">//// 02 // HOW IT WORKS</p>
+
+                <div class="stepper" id="stepper">
+
+                    <div class="steps" role="tablist" aria-label="Этапы работы Solver">
+
+                        <button type="button" class="step active" role="tab"
+                            id="tab0" aria-controls="stepPanel"
+                            aria-selected="true" tabindex="0" data-step="0">
+                            <b>01</b><span>ЗАРАЖЕНИЕ</span>
+                        </button>
+
+                        <button type="button" class="step" role="tab"
+                            id="tab1" aria-controls="stepPanel"
+                            aria-selected="false" tabindex="-1" data-step="1">
+                            <b>02</b><span>ПРОБУЖДЕНИЕ</span>
+                        </button>
+
+                        <button type="button" class="step" role="tab"
+                            id="tab2" aria-controls="stepPanel"
+                            aria-selected="false" tabindex="-1" data-step="2">
+                            <b>03</b><span>КОНТРОЛЬ</span>
+                        </button>
+
+                        <button type="button" class="step" role="tab"
+                            id="tab3" aria-controls="stepPanel"
+                            aria-selected="false" tabindex="-1" data-step="3">
+                            <b>04</b><span>РЕГЕНЕРАЦИЯ</span>
+                        </button>
+
+                        <button type="button" class="step" role="tab"
+                            id="tab4" aria-controls="stepPanel"
+                            aria-selected="false" tabindex="-1" data-step="4">
+                            <b>05</b><span>ЦЕНА</span>
+                        </button>
+
+                    </div>
+
+                    <div class="step-panel" id="stepPanel"
+                        role="tabpanel" aria-live="polite" aria-labelledby="tab0">
+
+                        <div class="panel-bar"><i id="stepBar"></i></div>
+
+                        <h4 id="stepTitle">01 // ЗАРАЖЕНИЕ</h4>
+
+                        <p id="stepText">
+                            Solver попадает в код дрона. В Cabin Fever Labs сотрудники сами добавляли его в код Worker Drones и записывали, как меняются способности и поведение. Заражение возможно и у «зомби»-дронов: так называют дронов, которых неправильно выключили, а потом они ожили.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOSTS -->
+        <section id="hosts">
+            <div class="wrap">
+                <p class="label">//// 03 // KNOWN HOSTS</p>
+
+                <div class="cards">
+
+                    <article class="card reveal">
+                        <span class="badge">ПЕРВЫЙ НОСИТЕЛЬ</span>
+                        <h2>CYN</h2>
+                        <p>Первый известный «зомби»-дрон с Solver. По данным вики, ожила сама на свалке и привела к гибели людей на Земле.</p>
+                        <p class="meta">HEARTBEAT // HOME // ABSOLUTE END</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="badge">НОСИТЕЛЬ</span>
+                        <h2>DOLL</h2>
+                        <p>Использует телекинез и телепортацию. В сериале раздавливает силой мысли робота-таракана, а над её глазом виден символ Solver.</p>
+                        <p class="meta">PILOT // THE PROMENING // DEAD END</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="badge">НОСИТЕЛЬ</span>
+                        <h2>UZI</h2>
+                        <p>Её силы достались от матери Nori. Сначала она не контролирует их, и Solver может овладеть ею. В финале Uzi сражается против Cyn.</p>
+                        <p class="meta">CABIN FEVER // DEAD END // ABSOLUTE END</p>
+                    </article>
+
+                    <article class="card reveal">
+                        <span class="badge">ПОДОПЫТНАЯ</span>
+                        <h2>NORI</h2>
+                        <p>Одна из дронов, которых люди заразили намеренно, пытаясь победить Solver. Solver использовал её, чтобы обрушить ядро Copper-9.</p>
+                        <p class="meta">THE PROMENING // MASS DESTRUCTION</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.1s">
+                        <span class="badge">МАЛЫЕ НОСИТЕЛИ</span>
+                        <h2>N, V, J</h2>
+                        <p>Disassembly Drones. Solver даёт им регенерацию. По данным вики, он сам создал их, чтобы остановить дальнейшие исследования.</p>
+                        <p class="meta">PILOT // DEAD END</p>
+                    </article>
+
+                    <article class="card reveal" style="--d:.2s">
+                        <span class="badge">МАСКИРОВКА</span>
+                        <h2>TESSA</h2>
+                        <p>В Dead End Solver появляется в облике Tessa Elliott. Настоящая Tessa, по данным вики, давно мертва.</p>
+                        <p class="meta">HEARTBEAT // DEAD END</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- NULL -->
+        <section id="null">
+            <div class="wrap">
+                <p class="label">//// 03.5 // [NULL]</p>
+
+                <div class="null-grid">
+
+                    <figure class="null-emblem reveal">
+                        <img
+                            src="null_emblem.png"
+                            width="1100"
+                            height="619"
+                            alt="Эмблема [NULL]: чёрная дыра с жёлтым светящимся диском"
+                            loading="lazy"
+                            onerror="this.closest('figure').remove()">
+
+                        <figcaption>[NULL] // SINGULARITY</figcaption>
+                    </figure>
+
+                    <div class="null-cards">
+
+                        <article class="card reveal">
+                            <span class="badge">ЧЁРНАЯ ДЫРА</span>
+                            <h2>ЧТО ТАКОЕ [NULL]</h2>
+                            <p>Сингулярность, которую создаёт Solver. По данным вики, так была уничтожена Земля: он создал [null]-сингулярность в её центре и поглотил планету вместе с оставшимися людьми.</p>
+                        </article>
+
+                        <article class="card reveal" style="--d:.1s">
+                            <span class="badge">COPPER-9</span>
+                            <h2>MASS DESTRUCTION</h2>
+                            <p>По данным вики, Yeva пыталась остановить руку Nori, создающую [null]-поле. После этого происходит частичный коллапс ядра Copper-9.</p>
+                            <p class="meta">THE PROMENING // MASS DESTRUCTION</p>
+                        </article>
+
+                        <article class="card reveal" style="--d:.2s">
+                            <span class="badge">МАСШТАБ</span>
+                            <h2>ДРУГИЕ ПЛАНЕТЫ</h2>
+                            <p>По данным вики, Solver отправлял Disassembly Drones на другие колонии людей, чтобы убить население, а сам оставался свободным и поглощал планеты.</p>
+                        </article>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOG -->
+        <section id="log">
+            <div class="wrap">
+                <p class="label">//// 04 // SOLVER LOG</p>
+
+                <div class="timeline">
+
+                    <div class="event reveal">
+                        <time>02 // HEARTBEAT</time>
+                        <p>ИИ Absolute Solver убивает Frank и Tim. Появляется Cyn.</p>
+                    </div>
+
+                    <div class="event reveal">
+                        <time>04 // CABIN FEVER</time>
+                        <p>Силы Uzi выходят из-под контроля. В сюжете появляются Cabin Fever Labs и keybug.</p>
+                    </div>
+
+                    <div class="event reveal">
+                        <time>05 // HOME</time>
+                        <p>Uzi помогает N вспомнить прошлое в Elliott Manor и узнать правду о Cyn.</p>
+                    </div>
+
+                    <div class="event reveal">
+                        <time>06 // DEAD END</time>
+                        <p>Solver в облике Tessa ведёт героев в лабораторию. Uzi временно оказывается им одержима. Выясняется, что Disassembly Drones создал сам Solver.</p>
+                    </div>
+
+                    <div class="event reveal">
+                        <time>07 // MASS DESTRUCTION</time>
+                        <p>Solver овладевает Nori. Раскрываются истоки событий.</p>
+                    </div>
+
+                    <div class="event reveal">
+                        <time>08 // ABSOLUTE END</time>
+                        <p>Финал: Uzi и N сражаются с Cyn.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FACTS -->
+        <section id="facts">
+            <div class="wrap">
+                <p class="label">//// 05 // CLASSIFIED FACTS</p>
+
+                <div class="facts">
+
+                    <article class="fact reveal">
+                        <b>01</b>
+                        <h4>ГОЛОС</h4>
+                        <p>Cyn и Absolute Solver озвучивает Allanah Fitzgerald.</p>
+                    </article>
+
+                    <article class="fact reveal" style="--d:.1s">
+                        <b>02</b>
+                        <h4>ОДНА ЦИФРА</h4>
+                        <p>По данным вики, лишь около 0,7% неправильно перезагруженных дронов заражаются Solver.</p>
+                    </article>
+
+                    <article class="fact reveal" style="--d:.2s">
+                        <b>03</b>
+                        <h4>МАТЕРИЯ</h4>
+                        <p>Worker Drones с Solver умеют управлять материей, а Disassembly Drones этого не умеют.</p>
+                    </article>
+
+                    <article class="fact reveal">
+                        <b>04</b>
+                        <h4>ЗАЧЕМ ДРОНЫ</h4>
+                        <p>Disassembly Drones, по данным вики, создал сам Solver, чтобы помешать дальнейшим исследованиям.</p>
+                    </article>
+
+                    <article class="fact reveal" style="--d:.1s">
+                        <b>05</b>
+                        <h4>СОЛНЦЕ И МАСЛО</h4>
+                        <p>У Solver есть побочные эффекты: носителям нужно пить масло убитых дронов, и они плохо переносят солнечный свет.</p>
+                    </article>
+
+                    <article class="fact reveal" style="--d:.2s">
+                        <b>06</b>
+                        <h4>СОБАЧКА</h4>
+                        <p>В Dead End Sparky кусает руку Solver в облике Tessa.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TERMINAL -->
+        <section id="terminal">
+            <div class="wrap">
+                <p class="label">//// 06 // TERMINAL</p>
+
+                <div class="terminal" id="term">
+
+                    <div class="term-bar">
+                        <i></i><i></i><i></i>
+                        <span>solver@copper-9:~</span>
+                    </div>
+
+                    <div class="term-out" id="termOut" aria-live="polite"></div>
+
+                    <div class="term-in">
+                        <span class="prompt">&gt;</span>
+                        <input
+                            id="termInput"
+                            type="text"
+                            autocomplete="off"
+                            spellcheck="false"
+                            aria-label="Команда терминала"
+                            placeholder="введите команду, например help">
+                    </div>
+
+                </div>
+
+                <div class="chips" id="chips">
+                    <button type="button" data-cmd="help">help</button>
+                    <button type="button" data-cmd="about">about</button>
+                    <button type="button" data-cmd="how">how</button>
+                    <button type="button" data-cmd="hosts">hosts</button>
+                    <button type="button" data-cmd="log">log</button>
+                    <button type="button" data-cmd="null">null</button>
+                    <button type="button" data-cmd="facts">facts</button>
+                    <button type="button" data-cmd="clear">clear</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 // MURDER DRONES DATABASE</p>
+        <p>ИНФОРМАЦИЯ ИЗ ОТКРЫТЫХ ИСТОЧНИКОВ // <span>ФАНАТСКИЙ САЙТ</span></p>
+    </footer>
+
+    <script src="main.js" defer></script>
+    <script src="solv.js" defer></script>
+    <script src="powers.js" defer></script>
+    <script src="models.js" defer></script>
+    <script src="./rain.js" defer></script>
+    <script src="lang-switch.js" defer></script>
+
+</body>
+</html>
